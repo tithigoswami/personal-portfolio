@@ -12,6 +12,12 @@ dist
 dist-ssr
 *.local
 
+node_modules/
+venv/
+dist/
+.env
+.env.local
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
